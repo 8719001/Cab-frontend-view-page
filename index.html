@@ -1,0 +1,545 @@
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Opt A Cab
+  </title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&amp;display=swap" rel="stylesheet"/>
+ </head>
+ <body class="bg-gray-100 font-roboto">
+    <header class=" text-white p-4 flex items-center">
+        <div class="flex items-center">
+            <img alt="Opt A Cab Logo" class="h-10" src="logo.webp"/>
+            <span class="ml-2 text-lg font-bold text-black">Opt A Cab</span>
+        </div>
+    
+        <div class="flex-grow flex justify-center">
+            <div class="flex items-center space-x-2   border-2 rounded">
+                <i class="fas fa-phone-alt ml-2" style="color:#996633;"></i>
+                <span class="  font-bold text-black">24x7</span>
+                <span class="bg-yellow-600 text-black rounded-r p-1">+91 9988885555 </span>
+            </div>
+        </div>
+                    
+        <div class="ml-auto">
+            <button class="bg-yellow-600 text-white px-4 py-2 rounded" onclick="openModal()">Login</button>
+        </div>
+    </header>
+    <div id="modal" class="fixed inset-0 flex items-center justify-center bg-black bg-opacity-50 hidden">
+        <div class="bg-white rounded-lg shadow-lg w-full max-w-xl sm:w-4/5 md:w-1/2 lg:w-1/3 h-auto">
+            
+            <!-- Header -->
+            <div class="flex justify-between items-center bg-[#805a22] text-white p-3 rounded-t-lg">
+                <span class="text-sm sm:text-base">Enter Your Mobile Number To Proceed</span>
+                <button onclick="closeModal()" class="text-black bg-white/20 hover:bg-white/40 rounded p-1">
+   <i class="fa-sharp fa-solid fa-xmark  "></i>
+                </button>
+            </div>
+    
+            <!-- Body -->
+            <div class="p-6">
+                <div class="flex items-center space-x-3  p-2 rounded">
+                    <select class="text-gray-700 text-sm w-24 outline-none bg-transparent">
+                        <option>India (+91)</option>
+                        <option>USA (+1)</option>
+                        <option>UK (+44)</option>
+                    </select>
+                    <input type="text" class="flex-1 border rounded px-3 py-2 text-sm w-full " placeholder="Eg. 99XXXXXXXX">
+                </div>
+    
+                <div class="flex justify-center mt-4">
+                    <button class="px-6 py-2 bg-[#805a22] text-white rounded-lg shadow-md hover:bg-[#6d4918] transition">
+                        Continue
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    <!-- JavaScript for Popup Functionality -->
+    <script>
+        function openModal() {
+            document.getElementById('modal').classList.remove('hidden');
+        }
+        function closeModal() {
+            document.getElementById('modal').classList.add('hidden');
+        }
+    </script>
+
+  <main class="bg-cover bg-center" style="background-image: url('https://traveltipsguides.com/wp-content/uploads/2021/10/airport-car-min-scaled.jpg');">
+   <div class="bg-black bg-opacity-50 text-center py-16">
+    <h1 class="text-4xl font-bold text-white">
+     Delivering Promises Across 2000+ Cities
+    </h1>
+    <div class="bg-white mt-8 mx-auto p-6 rounded-lg shadow-lg max-w-4xl">
+        <div class="flex justify-center mb-4 ">
+            <button class="bg-gray-200 text-gray-700 px-4 py-2 rounded-l-lg transition-all duration-300 
+                           hover:bg-yellow-500 hover:text-white 
+                           active:bg-yellow-700 active:text-white focus:bg-yellow-600 focus:text-white">
+                One Way
+            </button>
+            
+            <button class="bg-gray-200 text-gray-700 px-4 py-2 transition-all duration-300 
+                           hover:bg-yellow-500 hover:text-white 
+                           active:bg-yellow-700 active:text-white focus:bg-yellow-600 focus:text-white">
+                Round Trip
+            </button>
+            
+            <button class="bg-gray-200 text-gray-700 px-4 py-2 transition-all duration-300 
+                           hover:bg-yellow-500 hover:text-white 
+                           active:bg-yellow-700 active:text-white focus:bg-yellow-600 focus:text-white">
+                Local
+            </button>
+            
+            <button class="bg-gray-200 text-gray-700 px-4 py-2 rounded-r-lg transition-all duration-300 
+                           hover:bg-yellow-500 hover:text-white 
+                           active:bg-yellow-700 active:text-white focus:bg-yellow-600 focus:text-white">
+                Airport
+            </button>
+        </div>
+        
+        <div class="flex flex-wrap items-center gap-4 md:gap-6 p-4 bg-gray-100 rounded-lg">
+            <!-- From Input -->
+            <div class="w-full md:w-auto flex-1 min-w-[160px]">
+                <label class="block text-gray-700 text-sm" for="from">From</label>
+                <input class="w-full p-2 border rounded text-sm" id="from" placeholder="Enter Pick Up City" type="text"/>
+            </div>
+        
+            <!-- Swap Button -->
+            <button onclick="swapValues()" 
+                    class="p-2 bg-gray-200 mt-4 rounded-full border shadow hover:bg-gray-300 transition">
+                <i class="fas fa-exchange-alt text-gray-700"></i>
+            </button>
+        
+            <!-- To Input -->
+            <div class="w-full md:w-auto flex-1 min-w-[160px]">
+                <label class="block text-gray-700 text-sm" for="to">To</label>
+                <input class="w-full p-2 border rounded text-sm" id="to" placeholder="Enter Drop City" type="text"/>
+            </div>
+        
+            <!-- Pick Up Date -->
+            <div class="w-full md:w-auto flex-1 min-w-[160px]">
+                <label class="block text-gray-700 text-sm" for="pick-up-date">Pick Up Date</label>
+                <input class="w-full p-2 border rounded text-sm" id="pick-up-date" type="date"/>
+            </div>
+        
+            <!-- Pick Up Time -->
+            <div class="w-full md:w-auto flex-1 min-w-[160px]">
+                <label class="block text-gray-700 text-sm" for="pick-up-time">Pick Up Time</label>
+                <input class="w-full p-2 border rounded text-sm" id="pick-up-time" type="time"/>
+            </div>
+        </div>
+        
+        <script>
+            function swapValues() {
+                let fromInput = document.getElementById("from");
+                let toInput = document.getElementById("to");
+        
+                // Swap values
+                let temp = fromInput.value;
+                fromInput.value = toInput.value;
+                toInput.value = temp;
+            }
+        </script>
+        
+
+</div>    <button class="w-48 text-lg -mt-4 bg-yellow-600 rounded p-1">
+    Explore Labs
+</button>
+
+   <div class="text-center py-16 mt-9">
+    <h2 class="text-3xl font-bold text-white">
+     One Roof Taxi Solution
+    </h2>
+    <div class="flex justify-center space-x-4 mt-8">
+        <div class="relative w-full max-w-4xl mx-auto mt-8">
+            <!-- Swiper Main Container -->
+            <div class="relative w-full max-w-4xl mx-auto mt-8 overflow-hidden">
+                <!-- Swiper Main Container -->
+                <div class="swiper-container">
+                    <div class="swiper-wrapper">
+                        <!-- Slide 1 -->
+                        <div class="swiper-slide">
+                            <img alt="Driver Partner" class="rounded-lg shadow-lg w-full h-[250px] object-cover slide-img"
+                                src="https://storage.googleapis.com/a1aa/image/JkW_KoVFT9PYwlwMYS9zPUjdlTlmPBjHsQF1Ks84eyM.jpg"/>
+                        </div>
+            
+                        <!-- Slide 2 -->
+                        <div class="swiper-slide">
+                            <img alt="Roadtrip" class="rounded-lg shadow-lg w-full h-[250px] object-cover slide-img"
+                                src="https://storage.googleapis.com/a1aa/image/19qmDhsqwV37gXrhp3UKFNuDYlwkFrki6IoHSzp0ukA.jpg"/>
+                        </div>
+            
+                        <!-- Slide 3 -->
+                        <div class="swiper-slide">
+                            <img alt="Destination 3" class="rounded-lg shadow-lg w-full h-[250px] object-cover slide-img"
+                                src="https://storage.googleapis.com/a1aa/image/sample3.jpg"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img alt="Destination 3" class="rounded-lg shadow-lg w-full h-[250px] object-cover slide-img"
+                                src="https://storage.googleapis.com/a1aa/image/sample3.jpg"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img alt="Destination 3" class="rounded-lg shadow-lg w-full h-[250px] object-cover slide-img"
+                                src="https://storage.googleapis.com/a1aa/image/sample3.jpg"/>
+                        </div>
+                        <div class="swiper-slide">
+                            <img alt="Destination 3" class="rounded-lg shadow-lg w-full h-[250px] object-cover slide-img"
+                                src="https://storage.googleapis.com/a1aa/image/sample3.jpg"/>
+                        </div>
+                    </div>
+                </div>
+            
+                <!-- Navigation Buttons -->
+                <div class="absolute inset-0 flex items-center justify-between px-4">
+                    <div class="swiper-button-prev bg-black bg-opacity-50 text-white p-3 rounded-full cursor-pointer">
+                        &#10094;
+                    </div>
+                    <div class="swiper-button-next bg-black bg-opacity-50 text-white p-3 rounded-full cursor-pointer">
+                        &#10095;
+                    </div>
+                </div>
+            
+                <div class="swiper-pagination mt-4"></div>
+            </div>
+            
+            <!-- Swiper JS -->
+            <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+            <script>
+                var swiper = new Swiper(".swiper-container", {
+                    loop: true, // Loop enable
+                    autoplay: {
+                        delay: 2000, // Auto slide every 2 seconds
+                        disableOnInteraction: false,
+                    },
+                    slidesPerView: 1,
+                    spaceBetween: 20,
+                    breakpoints: {
+                        640: { slidesPerView: 2 },
+                        1024: { slidesPerView: 3 }
+                    },
+                    pagination: { el: ".swiper-pagination", clickable: true },
+                    navigation: { nextEl: ".swiper-button-next", prevEl: ".swiper-button-prev" },
+            
+                    // Custom Function to Move First Slide to End
+                    on: {
+                        slideChangeTransitionEnd: function () {
+                            let firstSlide = document.querySelector(".swiper-wrapper").firstElementChild;
+                            document.querySelector(".swiper-wrapper").appendChild(firstSlide.cloneNode(true)); // Clone first slide & move to end
+                            firstSlide.remove(); // Remove first slide
+                            swiper.update(); // Update Swiper to apply changes
+                        }
+                    }
+                });
+            </script>
+            
+        
+    </div>
+   </div>
+  </main>
+</section>
+<section class="py-16 text-center">
+    <div class="w-full">
+        <h1 class="text-3xl md:text-4xl font-bold mb-8 -mt-4">What Sets OPT A CAB Apart</h1>
+        
+        <div class="bg-yellow-900  p-6 -lg shadow-lg grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 text-center" style="width:100%;">
+            <div class="flex flex-row items-center">
+                <img class="w-20 h-20 object-cover rounded-full mb-4" src="" alt="Clean & Hygienic Car" />
+                <p class="text-white font-semibold m-3">Clean & Hygienic Car</p>
+            </div>
+            <div class="flex flex-row items-center">
+                <img class="w-20 h-20 object-cover rounded-full mb-4" src="" alt="Expert Drivers" />
+                <p class="text-white font-semibold m-3">Expert Drivers</p>
+            </div>
+            <div class="flex flex-row items-center">
+                <img class="w-20 h-20  rounded-full mb-4" src="" alt="Transparent Billing" />
+                <p class="text-white font-semibold m-3">Transparent Billing</p>
+            </div>
+            <div class="flex flex-row items-center">
+                <img class="w-20 h-20 object-cover rounded-full mb-4" src="" alt="Reliable Service" />
+                <p class="text-white font-semibold m-3">Reliable Service</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="relative text-white text-center -mt-16 " style="height: 600px;">
+    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('{{ asset('assets/background/background.jpg') }}');">
+        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+    </div>
+    <div class="container mx-auto relative z-10 px-6">
+        <h2 class="text-3xl md:text-4xl font-bold mb-8 pt-3">Our Services</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="bg-white bg-opacity-10 p-6 rounded-lg shadow-lg">
+                <img class="w-full h-40 object-cover rounded" src="{{ asset('assets/background/background.jpg') }}" />
+                <h5 class="text-xl font-semibold mt-4">Oneway Drops</h5>
+                <p class="mt-2">Travel across the nation without limits! With 1.5 million one-way routes, no destination is out of reach.</p>
+                <p class="mt-2 font-semibold">✅ 15 Lakh Routes ✅ Lowest Fares ✅ All Inclusive Prices</p>
+            </div>
+            <div class="bg-white bg-opacity-10 p-6 rounded-lg shadow-lg">
+                <img class="w-full h-40 object-cover rounded" src="{{ asset('assets/background/background.jpg') }}" />
+                <h5 class="text-xl font-semibold mt-4">Roundtrip Cabs</h5>
+                <p class="mt-2">Experience luxury with exclusive roundtrip cab services. Enjoy a smooth and relaxing ride.</p>
+                <p class="mt-2 font-semibold">✅ Expert Drivers ✅ Safety Certified ✅ Multiple Stops</p>
+            </div>
+            <div class="bg-white bg-opacity-10 p-6 rounded-lg shadow-lg">
+                <img class="w-full h-40 object-cover rounded" src="{{ asset('assets/background/background.jpg') }}" />
+                <h5 class="text-xl font-semibold mt-4">Local Rentals</h5>
+                <p class="mt-2">Navigate your city effortlessly with hourly rental cabs, ideal for meetings, shopping, and exploration.</p>
+                <p class="mt-2 font-semibold">✅ Flexible Packages ✅ Cab At Your Disposal ✅ Multiple Stops</p>
+            </div>
+            <div class="bg-white bg-opacity-10 p-6 rounded-lg shadow-lg">
+                <img class="w-full h-40 object-cover rounded" src="{{ asset('assets/background/background.jpg') }}" />
+                <h5 class="text-xl font-semibold mt-4">Airport Transfers</h5>
+                <p class="mt-2">Reliable airport transfer services ensuring stress-free pickups and drops across the nation.</p>
+                <p class="mt-2 font-semibold">✅ Reliability Guaranteed ✅ Lowest Fares ✅ Courteous Drivers</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="bg-white py-4 px-6 mt-3 border  mx-auto" style="max-width: 90%;">
+    <div class="container mx-auto flex flex-col lg:flex-row items-center gap-8">
+        <!-- Left Side: Text Content -->
+        <div class="lg:w-1/2 text-center lg:text-left">
+            <h3 class="text-2xl md:text-3xl font-bold mb-4">India’s Largest Intercity and Local Cab Services</h3>
+            <p class="text-gray-700 mb-4 text-justify">
+                Welcome to <strong>OPT A CAB</strong> – your trusted partner for premium and reliable car rental services, both intercity and local.
+                For over a decade, we’ve proudly held the title of India’s largest chauffeur-driven cab service, offering unmatched geographical coverage.
+                Planning an outstation trip? We go the extra mile by providing a thoughtfully curated travel kit and assisting you in crafting the perfect itinerary.
+                Booking with us is a breeze, thanks to our user-friendly cab booking app that takes the hassle out of planning your journey.
+          
+                With skilled and courteous drivers at the wheel, you’ll discover hidden gems and unforgettable experiences across India.
+                From the moment you book your ride to the time you return home, we ensure every mile of your journey is as enjoyable as the destination itself.
+                Let’s make your road trips extraordinary!
+            </p>
+        </div>
+        <!-- Right Side: Image -->
+        <div class="lg:w-1/2">
+            <img src="{{ asset('assets/background/taxi.jpg') }}" class="w-full h-auto rounded-lg shadow-lg" alt="Cab Service">
+        </div>
+    </div>
+</section>
+
+<section class="details mx-auto py-12 bg-white p-5 mt-8 " style="max-width: 90%;">
+    <div class="details-1 text-justify">
+        <p>For us, road trips are more than just journeys—they’re exhilarating adventures that showcase the diverse beauty of India. Every turn on the road offers a story, every destination a new discovery. At <strong>OPT A CAB</strong>, we’re passionate about traveling by road, and we’re committed to sharing that joy with you.</p>
+
+        <p>Why worry about driving when you can sit back, relax, and let our expert chauffeurs take the wheel? Your vacation time should be entirely yours to savor. With our services spanning over <strong>2000+ cities across India</strong>, you’re free to explore wherever your heart takes you.</p>
+
+        <p>We believe road trips are a treasure trove of moments: breathing in fresh air, diving into unique cultures, and indulging in authentic local flavors. It’s these small surprises on the road that turn travel into an enriching experience. Whether you’re drawn to the serene backwaters of Alleppey, the historic charm of Khajuraho, or the tranquil beaches of Alibag, we’ll help you get there. Pack your bags every weekend and uncover the hidden gems around you.</p>
+
+        <h3 class="text-xl font-bold mt-6">Seamless Travel, Made for You</h3>
+
+        <p>Planning your next getaway is effortless. Book a cab on our <strong>user-friendly website</strong>, call us at <strong>+919988885555</strong> to discuss your travel plans in detail, or use our handy <strong>cab booking app</strong> for a hassle-free experience. When you choose us, we go the extra mile—literally. From providing a curated travel kit to assisting with your itinerary, we ensure your journey is nothing short of exceptional.</p>
+
+        <h3 class="text-xl font-bold mt-6">Wherever You Go, We’ve Got You Covered</h3>
+
+        <ul class="list-disc pl-6">
+            <li><strong>Outstation Trips:</strong> Explore top destinations, iconic landmarks, and savor the best local cuisines with our intercity cab services.</li>
+            <li><strong>Airport Transfers:</strong> Just landed? Use our airport taxi for a smooth last-mile journey to your destination, complete with scenic stops along the way.</li>
+            <li><strong>One-Way Drops:</strong> Travel to your hometown or a new destination without paying for the return trip. Our affordable one-way cab service is perfect for wanderers who love to explore without looking back.</li>
+            <li><strong>Local Explorations:</strong> Take a day to rediscover your city. Our local taxi packages let you visit historic landmarks, scenic parks, bustling markets, and more.</li>
+        </ul>
+
+        <p>For the free-spirited traveler who thrives on spontaneity, our one-way drop services cater to those who love hitting the road with no set plan. Wherever your adventure leads, we’re here to make your journey unforgettable.</p>
+
+        <p>So, whether you’re planning a family reunion, a weekend escape, or an uncharted adventure, <strong>travel begins with OPT A CAB</strong>. Let’s hit the road!</p>
+    </div>
+</section>
+
+<section class="recent-blogs bg-white  mx-auto py-12 p-8 mt-8" style="max-width: 90%;">
+    <div class="container">
+        <div class="section-title flex justify-between items-center mb-6">
+            <h2 class="text-2xl font-bold">Recent Blogs</h2>
+            <a href="#" class="text-blue-500 hover:underline">See All</a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="blog-card bg-white shadow-lg rounded-lg overflow-hidden">
+                <img src="{{ asset('assets/background/place1.jpg') }}" alt="India Unmapped - OPT A CAB's Travel Magazine 2025" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <span class="text-gray-500 text-sm">December 06, 2024</span>
+                    <h3 class="text-lg font-semibold mt-2">India Unmapped - OPT A CAB's Travel Magazine 2025</h3>
+                    <p class="text-gray-700 mt-2">Our travel experts present OPT A CAB's Travel Magazine - India Unmapped, a curated collection of travel guides filled with expert tips.</p>
+                </div>
+            </div>
+            <div class="blog-card bg-white shadow-lg rounded-lg overflow-hidden">
+                <img src="{{ asset('assets/background/place2.jpg') }}" alt="Things to do in Dwarkadhish Temple - A Complete Travel Guide" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <span class="text-gray-500 text-sm">December 02, 2024</span>
+                    <h3 class="text-lg font-semibold mt-2">Things to do in Dwarkadhish Temple - A Complete Travel Guide</h3>
+                    <p class="text-gray-700 mt-2">Dwarkadhish Temple, also known as the Jagat Mandir, is one of the most revered Hindu temples in India...</p>
+                </div>
+            </div>
+            <div class="blog-card bg-white shadow-lg rounded-lg overflow-hidden">
+                <img src="{{ asset('assets/background/place3.jpg') }}" alt="Things to do in Padmanabhaswamy Temple - A Complete Travel Guide" class="w-full h-48 object-cover">
+                <div class="p-4">
+                    <span class="text-gray-500 text-sm">December 01, 2024</span>
+                    <h3 class="text-lg font-semibold mt-2">Things to do in Padmanabhaswamy Temple - A Complete Travel Guide</h3>
+                    <p class="text-gray-700 mt-2">A symbol of Indian architecture and spirituality, the Padmanabhaswamy Temple in Trivandrum is dedicated to Lord Vishnu...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="taxi-container mx-auto py-12 flex flex-col bg-white p-5 mt-8  lg:flex-row items-center gap-10" style="width: 90%;">
+    <div class="taxi-text lg:w-1/2 text-justify">
+        <p>Has your car been sitting idle in the garage for months? Are you looking for a way to not only get it back on the road but also earn a handsome income in the process?</p>
+        <p>Look no further! With <strong>OPT A CAB</strong>, India’s most trusted taxi service network, your search ends here. Join us as a partner and unlock incredible earning opportunities.</p>
+        <p>Our online taxi attachment platform makes it easy for you to connect your vehicle to our system. Whether you’re a business owner or an independent driver, partnering with us means hassle-free integration and steady income.</p>
+        <p>Turn your car into a revenue-generating asset with <strong>OPT A CAB</strong>let's hit the road together!</p>
+        <p class="flex justify-center">
+            <a href="{{url('/attachtaxi')}}" class="bg-yellow-600 text-white px-6 py-2 rounded-lg shadow-lg hover:bg-yellow-700">
+                Attach Your Taxi
+            </a>
+        </p>
+            </div>
+    <div class="taxi-image lg:w-1/2">
+        <img src="{{ asset('assets/background/driver.jpg') }}" alt="Driver in Taxi" class="w-full h-auto rounded-lg shadow-lg">
+    </div>
+</section>
+<html>
+ <head>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+ </head>
+ <body class="bg-[#8B5E34] text-white">
+  <footer class="py-8">
+   <div class="container mx-auto flex flex-col md:flex-row justify-between items-center">
+    <div class="mb-8 md:mb-0">
+     <img alt="OPT A CAB logo with text 'Promises Delivered' and 'One roof taxi solutions'" class="w-64" height="100" src="logo.webp"/>
+    </div>
+    <div class="flex flex-col md:flex-row text-center md:text-left">
+     <div class="mb-8 md:mb-0 md:mr-16">
+      <h3 class="font-bold mb-4">
+       Company
+      </h3>
+      <ul>
+       <li class="mb-2">
+        <a class="hover:underline" href="#">
+         About Us
+        </a>
+       </li>
+       <li class="mb-2">
+        <a class="hover:underline" href="#">
+         Media Coverage
+        </a>
+       </li>
+       <li class="mb-2">
+        <a class="hover:underline" href="#">
+         Careers
+        </a>
+       </li>
+       <li class="mb-2">
+        <a class="hover:underline" href="#">
+         Privacy Policy
+        </a>
+       </li>
+       <li class="mb-2">
+        <a class="hover:underline" href="#">
+         Terms &amp; Conditions
+        </a>
+       </li>
+       <li class="mb-2">
+        <a class="hover:underline" href="#">
+         Refunds
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div class="mb-8 md:mb-0 md:mr-16">
+      <h3 class="font-bold mb-4">
+       Services
+      </h3>
+      <ul>
+       <li class="mb-2">
+        <a class="hover:underline" href="#">
+         Outstation Cab
+        </a>
+       </li>
+       <li class="mb-2">
+        <a class="hover:underline" href="#">
+         Local Hourly Packages
+        </a>
+       </li>
+       <li class="mb-2">
+        <a class="hover:underline" href="#">
+         Airport Transport
+        </a>
+       </li>
+       <li class="mb-2">
+        <a class="hover:underline" href="#">
+         Attach Your Cab
+        </a>
+       </li>
+       <li class="mb-2">
+        <a class="hover:underline" href="#">
+         Quick Links
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div>
+      <h3 class="font-bold mb-4">
+       Get In Touch
+      </h3>
+      <ul>
+       <li class="mb-2">
+        <a class="hover:underline" href="#">
+         Contact Us
+        </a>
+       </li>
+       <li class="mb-2">
+        <a class="hover:underline" href="#">
+         Sitemap
+        </a>
+       </li>
+       <li class="mb-2">
+        <a class="hover:underline" href="#">
+         XML Sitemap
+        </a>
+       </li>
+      </ul>
+     </div>
+    </div>
+   </div>
+   <div class="container mx-auto mt-8 text-center md:text-left">
+    <p class="mb-4">
+     © Copyright OPT A CAB
+    </p>
+    <div class="flex justify-center md:justify-start space-x-4">
+     <a class="hover:text-gray-400" href="#">
+      <i class="fab fa-instagram">
+      </i>
+     </a>
+     <a class="hover:text-gray-400" href="#">
+      <i class="fab fa-facebook">
+      </i>
+     </a>
+     <a class="hover:text-gray-400" href="#">
+      <i class="fab fa-twitter">
+      </i>
+     </a>
+     <a class="hover:text-gray-400" href="#">
+      <i class="fab fa-youtube">
+      </i>
+     </a>
+    </div>
+   </div>
+  </footer>
+ </body>
+</html>
+ </body>
+</html>
